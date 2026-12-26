@@ -53,8 +53,7 @@
         color: #333;
         margin: 0;
         padding: 14px;
-        text-align: center;
-        min-height: 100vh;
+        text-align: center
         overflow-x: hidden;
         line-height: 1.65;
     }
