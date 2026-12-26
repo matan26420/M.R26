@@ -69,7 +69,7 @@
     width: 100%;
     max-width: 100%;
     padding-left: 12px;
-    padding-right: 12px;
+    padding-right: 32px;
   }
 }
     body::before {
