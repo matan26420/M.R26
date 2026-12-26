@@ -81,7 +81,7 @@
                     url('21215792-729b-4a30-ac73-18f9a904b58c.jpg') center / cover no-repeat;
     }
     .container {
-        max-width: 680px;
+        max-width: 100%;
         margin: 0 auto;
         background: #fff;
         padding: 26px;
