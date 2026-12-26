@@ -9,8 +9,8 @@
     <meta property="og:description" content="שירות מקיף, מקצועי ומהיר מקרית שמונה ועד באר שבע">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#1a73e8">
-    <link rel="canonical" href="https://matan26420.github.io/M.R--/">
-    <meta property="og:image" content="https://matan26420.github.io/M.R--/1793908727293.jpg">
+    <link rel="canonical" href=https://matan26420.github.io/M.R26/>
+    <meta property="og:image" content="https://matan26420.github.io/M.R26//1793908727293.jpg">
 <script type="application/ld+json">
 <link rel="manifest" href="/manifest.json">
       {
@@ -1752,7 +1752,7 @@
             </div>
         </div>
     </div>
-    <footer>Matan Richter © M.R. הכל לבית</footer>
+    <footer>👋 © M.R. הכל לבית</footer>
 </div>
 <div class="reg-modal" id="regModal" role="dialog" aria-modal="true">
     <div class="reg-card">
