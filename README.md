@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>M.R. הכל לבית</title>
+    <link rel="canonical" href="https://matan26420.github.io/M.R26/>
     <meta name="description" content="M.R. הכל לבית – אינסטלציה, חשמל, צבע, שיפוצים, הובלות וניקיון מקרית שמונה ועד באר שבע.">
     <meta property="og:title" content="M.R. הכל לבית – שיפוצים, אינסטלציה, חשמל והובלות">
     <meta property="og:description" content="שירות מקיף, מקצועי ומהיר מקרית שמונה ועד באר שבע">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#1a73e8">
-    <link rel="canonical" href="https://matan26420.github.io/M.R26/>
     <meta property="og:image" content="https://matan26420.github.io/M.R26//1793908727293.jpg">
 <script type="application/ld+json">
 <link rel="manifest" href="/manifest.json">
