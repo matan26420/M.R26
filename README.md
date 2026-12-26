@@ -83,8 +83,6 @@
     .container {
         max-width: 100%;
         margin: 0 auto;
-        background: #fff;
-        padding: 26px;
         border-radius: 22px;
         box-shadow: 0 20px 60px rgba(0,0,0,.28);
     }
