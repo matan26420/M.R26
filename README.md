@@ -90,7 +90,7 @@
     h1 {
         font-size: 30px;
         font-weight: 800;
-        color: #0f2a47;
+        color: #0fff
         margin: 6px 0 4px;
         letter-spacing: -.3px;
     }
@@ -98,7 +98,9 @@
     .container > p {
         color: #5b6675;
         font-size: 16px;
-        margin: 0 0 6px;
+        margin:#0fff 
+        text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        
     }
 
     h2 {
